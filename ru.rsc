@@ -4445,6 +4445,9 @@
 /ip firewall address-list add list=ru address=137.22.153.0/24
 /ip firewall address-list add list=ru address=137.22.154.0/23
 /ip firewall address-list add list=ru address=137.22.156.0/22
+/ip firewall address-list add list=ru address=137.44.228.0/22
+/ip firewall address-list add list=ru address=137.44.232.0/21
+/ip firewall address-list add list=ru address=137.44.240.0/20
 /ip firewall address-list add list=ru address=138.16.128.0/21
 /ip firewall address-list add list=ru address=138.16.136.0/23
 /ip firewall address-list add list=ru address=138.16.140.0/22

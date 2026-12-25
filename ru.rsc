@@ -1799,7 +1799,6 @@
 /ip firewall address-list add list=ru address=84.22.128.0/19
 /ip firewall address-list add list=ru address=84.22.192.0/19
 /ip firewall address-list add list=ru address=84.23.32.0/19
-/ip firewall address-list add list=ru address=84.38.0.0/24
 /ip firewall address-list add list=ru address=84.38.2.0/23
 /ip firewall address-list add list=ru address=84.38.6.0/23
 /ip firewall address-list add list=ru address=84.38.176.0/20
@@ -4564,6 +4563,7 @@
 /ip firewall address-list add list=ru address=152.89.132.0/22
 /ip firewall address-list add list=ru address=152.89.196.0/24
 /ip firewall address-list add list=ru address=152.89.216.0/22
+/ip firewall address-list add list=ru address=152.228.109.0/24
 /ip firewall address-list add list=ru address=152.228.110.0/23
 /ip firewall address-list add list=ru address=152.228.112.0/20
 /ip firewall address-list add list=ru address=153.51.32.0/19
@@ -4573,6 +4573,7 @@
 /ip firewall address-list add list=ru address=153.76.178.0/23
 /ip firewall address-list add list=ru address=153.79.176.0/20
 /ip firewall address-list add list=ru address=153.80.163.0/24
+/ip firewall address-list add list=ru address=153.80.171.0/24
 /ip firewall address-list add list=ru address=153.80.172.0/22
 /ip firewall address-list add list=ru address=153.80.176.0/20
 /ip firewall address-list add list=ru address=153.80.224.0/19

@@ -1173,8 +1173,7 @@
 /ip firewall address-list add list=ru address=77.91.64.0/21
 /ip firewall address-list add list=ru address=77.91.72.0/22
 /ip firewall address-list add list=ru address=77.91.78.0/23
-/ip firewall address-list add list=ru address=77.91.84.0/22
-/ip firewall address-list add list=ru address=77.91.88.0/21
+/ip firewall address-list add list=ru address=77.91.80.0/20
 /ip firewall address-list add list=ru address=77.91.192.0/21
 /ip firewall address-list add list=ru address=77.91.208.0/24
 /ip firewall address-list add list=ru address=77.91.224.0/21
